@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------
+#  Géosons, Jekyll / GitHub Pages
+#  Reconstruction du blog geosons.fr (WordPress + OceanWP + Elementor, 2021-2024).
+#  Mise en page reprise d'OceanWP : en-tête vertical à gauche, barre noire,
+#  bandeau de titre anthracite, panneaux sable et beige rosé.
+# ---------------------------------------------------------------
+
+title: "Geosons"
+tagline: "Nature et balades sonores"
+description: "Blog pédagogique dédié aux milieux sonores : écologie sonore, géopoétique, éducation à la nature."
+author: "Marie-Léa Pouliquen"
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
+
+# --- Adresse du site ------------------------------------------------
+# Domaine dédié geosons.fr : url "https://geosons.fr", baseurl "" et fichier CNAME contenant geosons.fr
+# Dépôt de projet sans domaine (ex. github.io/geosons) : baseurl "/geosons"
+url: "https://geosons.fr"
+baseurl: ""
+
+contact_email: "contact.geosons@gmail.com"
+instagram: "https://www.instagram.com/geo.sons/"
+terraklima: "https://terraklima.fr/"
+
+# --- Collections ------------------------------------------------------
+# Le Mag' : les cinq numéros, aux mêmes adresses que sur l'ancien site (/numero-1-paysages-sonores/…)
+collections:
+  mag:
+    output: true
+    permalink: /:name/
+  # Module « Acoustique environnementale » (SYA France 2021-22), d'après les documents Word du cours
+  ecoacoustique:
+    output: true
+    permalink: /ecoacoustique/:name/
+
+defaults:
+  - scope: { path: "", type: mag }
+    values: { layout: numero }
+  - scope: { path: "", type: ecoacoustique }
+    values: { layout: lecon }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+# Articles (Collec'sons, travaux SYA) aux mêmes adresses que sur l'ancien site : /au-clouet-carantec/
+permalink: /:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["apos", "apos", "laquo", "raquo"]
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - vendor/
+  - .jekyll-cache/

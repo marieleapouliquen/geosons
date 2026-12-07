@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{%- assign etapes = site.ecoacoustique | sort: "ordre" %}
+<article class="content lecon">
+  <p class="numero-kicker"><span class="sticker sticker-lecon">Module Écoacoustique · {{ page.type }}</span> <span class="numero-date">Étape {{ page.ordre }} sur {{ etapes.size }}</span></p>
+  {{ content }}
+  <nav class="numero-nav" aria-label="Étapes du module">
+    {%- assign prev_n = page.ordre | minus: 1 %}{% assign next_n = page.ordre | plus: 1 %}
+    {%- for e in etapes %}
+    {%- if e.ordre == prev_n %}<a class="prev" href="{{ e.url | relative_url }}">← {{ e.title }}</a>{% endif %}
+    {%- if e.ordre == next_n %}<a class="next" href="{{ e.url | relative_url }}">{{ e.title }} →</a>{% endif %}
+    {%- endfor %}
+  </nav>
+  <p class="back"><a href="{{ '/ecoacoustique/' | relative_url }}">↑ Sommaire du module</a></p>
+</article>

@@ -1,0 +1,13 @@
+---
+title: "Module Écoacoustique"
+permalink: /ecoacoustique/
+description: "Module d’acoustique environnementale conçu pour les élèves de Sciences Environnementales de School Year Abroad France (2021-22)."
+---
+<p class="lead">Module d’acoustique environnementale conçu pour les élèves de Sciences Environnementales de School Year Abroad France (École Américaine de Rennes), en 2021-22 : comprendre le son, mesurer et cartographier l’environnement sonore de la ville, puis étudier les impacts écologiques des nuisances sonores.</p>
+{%- assign etapes = site.ecoacoustique | sort: "ordre" %}
+<ol class="module-list">
+  {%- for e in etapes %}
+  <li><a href="{{ e.url | relative_url }}"><span class="module-type">{{ e.type }}</span><span class="module-title">{{ e.title }}</span></a></li>
+  {%- endfor %}
+</ol>
+<p class="note">Les travaux des élèves issus de ce module sont publiés dans <a href="{{ '/numero-4-les-impacts-ecologiques-de-la-pollution-sonore/' | relative_url }}">le Mag’</a> et dans les <a href="{{ '/categorie/sya22/' | relative_url }}">travaux de la classe SYA 2022</a>.</p>

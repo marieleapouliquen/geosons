@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="site-footer-inner{% if page.url == '/' %} with-photo{% endif %}">
+    {%- if page.url == '/' %}<img class="footer-photo" src="{{ '/assets/img/site/ml2.jpg' | relative_url }}" alt="Marie-Léa Pouliquen" width="150">{% endif %}
+    <div>
+    <p>Créé en 2021, <strong>Geosons</strong> est un blog pédagogique dédié aux milieux sonores. Dans ce projet, l’écoute est une posture engagée et curieuse de la complexité du monde qui nous entoure. Le son est à la fois outil de connaissance, matériau de création et sujet de réflexion.</p>
+    <p><strong>Rédaction, conception du site et design graphique :</strong> {{ site.author }}</p>
+    <p><strong>Pour tout renseignement :</strong> <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+    <p class="small"><a href="{{ '/politique-de-confidentialite/' | relative_url }}">Politique de confidentialité</a> · © 2021–{{ site.time | date: '%Y' }} {{ site.author }}</p>
+  </div>
+  </div>
+</footer>

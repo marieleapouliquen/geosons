@@ -1,0 +1,13 @@
+---
+title: "Travaux de la classe SYA 2022"
+permalink: /categorie/sya22/
+---
+{%- assign liste = site.categories.sya22 %}
+<div class="collecsons-head">
+  <p>Travaux scolaires réalisés par les élèves de Sciences Environnementales de School Year Abroad.</p>
+</div>
+<div class="cards">
+  {%- for p in liste %}
+  {% include card-post.html post=p %}
+  {%- endfor %}
+</div>

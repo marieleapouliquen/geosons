@@ -1,0 +1,19 @@
+<header class="side" id="site-header">
+  <div class="side-inner">
+    <a class="side-logo" href="{{ '/' | relative_url }}" aria-label="Geosons, accueil">
+      <img src="{{ '/assets/img/site/logo-geosons.png' | relative_url }}" alt="Geosons par Terraklima" width="250" height="250">
+    </a>
+    <nav class="side-nav" id="side-nav" aria-label="Menu principal">
+      <ul>
+        {%- for item in site.data.navigation %}
+        {%- assign current = false %}
+        {%- if page.url == item.url %}{% assign current = true %}{% endif %}
+        {%- if item.url == "/collecsons/" and page.categories contains "collecsons" %}{% assign current = true %}{% endif %}
+        {%- if item.url == "/ecoacoustique/" and page.collection == "ecoacoustique" %}{% assign current = true %}{% endif %}
+        <li{% if current %} class="current"{% endif %}><a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+        <li class="ext"><a href="{{ site.terraklima }}"><span class="ext-ico" aria-hidden="true">↗</span>Aller sur terraklima</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="content numero numero-{{ page.numero }}">
+  <p class="numero-kicker"><span class="sticker sticker-{{ page.numero }}">Le Mag’ · Numéro {{ page.numero }}</span> <span class="numero-date">{{ page.parution }}</span></p>
+  {{ content }}
+  {%- assign numeros = site.mag | sort: "numero" %}
+  <nav class="numero-nav" aria-label="Autres numéros">
+    {%- assign prev_n = page.numero | minus: 1 %}{% assign next_n = page.numero | plus: 1 %}
+    {%- for n in numeros %}
+    {%- if n.numero == prev_n %}<a class="prev" href="{{ n.url | relative_url }}">← {{ n.title }}</a>{% endif %}
+    {%- if n.numero == next_n %}<a class="next" href="{{ n.url | relative_url }}">{{ n.title }} →</a>{% endif %}
+    {%- endfor %}
+  </nav>
+</article>

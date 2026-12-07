@@ -1,0 +1,46 @@
+---
+title: "Collec’sons"
+permalink: /collecsons/
+description: "Collecte participative de moments sonores : écoutez les enregistrements et contribuez."
+---
+{%- assign collec = site.categories.collecsons %}
+<div class="collecsons-head">
+  <h2>Collecte participative de moments sonores</h2>
+  <p class="sub">Réalisée au gré des envies</p>
+  <p>Le but de ce projet participatif est de collecter des capsules sonores provenant d’endroits variés. Pour participer, nul besoin d’un enregistreur audio haut de gamme, un téléphone fait l’affaire !</p>
+  <div class="merci">
+    <h3>Merci à</h3>
+    <ul>
+      <li>Benjamin</li><li>Eric</li><li>Julie</li><li>Patricia</li><li>Jonathan</li><li>Ricardo</li><li>Thibault</li><li>Florence</li><li>… pour votre participation !</li>
+    </ul>
+  </div>
+</div>
+
+{%- assign lieux = "" | split: "" %}
+{%- for p in collec %}{% if p.lieu %}{% assign ls = p.lieu | split: ", " %}{% for l in ls %}{% assign lieux = lieux | push: l %}{% endfor %}{% endif %}{% endfor %}
+{%- assign lieux = lieux | uniq | sort %}
+{%- if lieux.size > 1 %}
+<div class="filters" role="group" aria-label="Filtrer par lieu">
+  <button type="button" data-filter="*" aria-pressed="true">Tous ({{ collec.size }})</button>
+  {%- for l in lieux %}<button type="button" data-filter="{{ l | escape }}" aria-pressed="false">{{ l }}</button>{% endfor %}
+</div>
+{%- endif %}
+
+<div class="cards">
+  {%- for p in collec %}
+  {% include card-post.html post=p %}
+  {%- endfor %}
+</div>
+
+<section class="howto">
+  <div class="content">
+    <h2>Comment contribuer ?</h2>
+    <ol>
+      <li><strong>Commencez par choisir un lieu qui vous inspire.</strong> Il peut s’agir d’un endroit calme ou bien animé, teinté de sons naturels ou à dominance fortement anthropique… c’est à vous de voir !</li>
+      <li><strong>Essayez d’identifier les sons qui composent votre paysage sonore.</strong> <em>Qui</em> ou <em>qu’est-ce qui</em> produit les sons autour de vous ? Sont-ils constants ou bien intermittents ? Est-ce que leur source se déplace ou, au contraire, est-elle ancrée à sa place ? … Ecoutez et analysez votre environnement pendant 5 à 10 minutes <strong>silencieusement</strong>.</li>
+      <li>Lorsque vous êtes prêts, <strong>prenez votre enregistreur / portable et réalisez un point d’écoute</strong> (durée minimum de 1 minute).</li>
+      <li>Enfin, <strong>prenez une photo du lieu.</strong> Pour les plus imaginatifs : vous pouvez aussi réaliser le croquis du paysage, dessiner un élément particulièrement marquant ou encore écrire un texte, un poème… Bref, laissez parler votre imagination !</li>
+      <li>Pour finir, <strong>envoyez-nous votre enregistrement audio, votre illustration et/ou votre texte</strong> à <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> en mettant dans l’intitulé de votre mail <em>“Collec’sons + votre nom + lieu et date d’enregistrement”</em>.</li>
+    </ol>
+  </div>
+</section>

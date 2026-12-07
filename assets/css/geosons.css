@@ -1,0 +1,326 @@
+/* =====================================================================
+   Géosons — feuille de style
+   Reprend la mise en page OceanWP « vertical header / left header »
+   et les réglages Elementor de geosons.fr (2023-2024).
+   ===================================================================== */
+
+:root {
+  --anthracite: #404040;     /* bandeau de titre, cadres des numéros, pied */
+  --noir: #000;
+  --gris-side: #c9c9c9;      /* colonne de gauche */
+  --sable: #f2e0bd;          /* bande latérale des panneaux */
+  --rose: #f2e0d3;           /* panneau beige rosé (Le Mag') */
+  --bleu: #38b6ff;           /* couleur d'accent OceanWP */
+  --corail: #ff5757;
+  --orange: #ffaf16;
+  --lime: #d9ff16;
+  --olive: #4d5c00;
+  --prune: #500736;
+  --vert: #076307;
+  --vert-clair: #92c02f;
+  --texte: #000;
+  --texte-doux: #555;
+  --side-w: 300px;
+  --font-titre: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --font-texte: "Urbanist", "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-texte);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: var(--texte);
+  background: #fff;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--bleu); text-decoration: none; }
+a:hover { color: #1a8fd1; text-decoration: underline; }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-titre); font-weight: 600; line-height: 1.35; margin: 1.6em 0 .6em; color: #000; }
+h2 { font-size: 24px; }
+h3 { font-size: 20px; }
+h4 { font-size: 17px; }
+p { margin: 0 0 1.1em; }
+blockquote {
+  margin: 1.5em 0; padding: .2em 0 .2em 1.4em;
+  border-left: 3px solid var(--bleu);
+  font-style: italic; color: #222;
+}
+hr { border: 0; border-top: 1px solid #e6e6e6; margin: 2.5em 0; }
+:focus-visible { outline: 2px solid var(--bleu); outline-offset: 2px; }
+
+.skip { position: absolute; left: -9999px; top: 0; background: #000; color: #fff; padding: 8px 14px; z-index: 100; }
+.skip:focus { left: 8px; top: 8px; }
+
+/* ---------- Ossature : colonne fixe + page ---------- */
+.wrap { min-height: 100vh; }
+.side {
+  position: fixed; inset: 0 auto 0 0; width: var(--side-w);
+  background: var(--gris-side) url("../img/site/fond-colonne.png") center bottom / cover no-repeat;
+  overflow-y: auto; z-index: 20;
+}
+.home .side { background-image: url("../img/site/fond-accueil.png"); }
+.side::before { /* voile anthracite 29 % d'OceanWP */
+  content: ""; position: absolute; inset: 0; background: rgba(64,64,64,.18); pointer-events: none;
+}
+.side-inner { position: relative; padding: 50px 0; min-height: 100%; display: flex; flex-direction: column; }
+.side-logo { display: block; width: 240px; margin: 0 auto 36px; }
+.side-logo img { width: 100%; }
+.side-nav ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255,255,255,.55); }
+.side-nav li { border-bottom: 1px solid rgba(255,255,255,.55); }
+.side-nav a {
+  display: block; padding: 13px 30px;
+  background: rgba(255,255,255,.32);
+  color: #fff; font-family: var(--font-titre); font-size: 13px; font-weight: 700; line-height: 1.3;
+  text-shadow: 0 0 2px rgba(0,0,0,.35);
+  transition: background .2s, color .2s;
+}
+.side-nav a:hover { background: rgba(255,255,255,.6); color: var(--anthracite); text-decoration: none; text-shadow: none; }
+.side-nav li.current a { background: #fff; color: var(--corail); text-shadow: none; }
+.side-nav li.ext a { font-weight: 500; }
+.ext-ico { display: inline-block; margin-right: 8px; }
+
+.page { margin-left: var(--side-w); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+
+/* ---------- Barre noire du haut ---------- */
+.topbar {
+  background: var(--noir); color: #fff;
+  display: flex; align-items: center; justify-content: flex-end;
+  padding: 6px 24px; min-height: 44px;
+}
+.topbar-brand, .menu-toggle { display: none; }
+.social { list-style: none; display: flex; gap: 6px; margin: 0; padding: 0; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 32px; color: #fff; }
+.social a:hover { color: var(--bleu); }
+
+/* ---------- Bandeau de titre ---------- */
+.page-header { background: var(--anthracite); padding: 34px 40px; text-align: center; }
+.page-header-title { margin: 0; color: #fff; font-family: var(--font-titre); font-weight: 400; font-size: 28px; line-height: 1.3; }
+
+/* ---------- Contenu courant ---------- */
+.content { max-width: 920px; margin: 0 auto; padding: 50px 40px 70px; }
+.content > :first-child { margin-top: 0; }
+.content img { margin: 1.5em auto; }
+.content figure { margin: 2em 0; }
+.content figcaption { font-size: 14px; color: var(--texte-doux); text-align: center; margin-top: -.6em; }
+.content ul, .content ol { padding-left: 1.3em; }
+.content li { margin-bottom: .35em; }
+.content table { border-collapse: collapse; width: 100%; margin: 1.5em 0; font-size: 15px; }
+.content th, .content td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+.content iframe { max-width: 100%; border: 0; }
+.lead { font-size: 18px; }
+.small { font-size: 14px; }
+.note {
+  background: #fafafa; border-left: 4px solid var(--orange);
+  padding: 14px 18px; font-size: 15px; color: #333;
+}
+
+/* =====================================================================
+   Accueil (reprise des sections Elementor de la page 18)
+   ===================================================================== */
+.band { padding: 60px 40px; }
+.band-inner { max-width: 1100px; margin: 0 auto; }
+.band-stripe { background-image: linear-gradient(90deg, #fff 90%, var(--sable) 10%); }
+.band-rose { background: var(--rose); }
+.band-dark { background: var(--anthracite); color: #fff; }
+.band h2 { font-family: var(--font-titre); font-size: 28px; font-weight: 600; margin: 0 0 .8em; }
+
+.intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: start; padding-right: 10%; }
+.intro p { max-width: 34em; }
+.keywords { list-style: none; margin: 40px 0 0; padding: 0; position: relative; min-height: 200px; }
+.keywords li { font-family: var(--font-texte); font-size: 24px; font-weight: 500; line-height: 1.2; }
+.keywords li:nth-child(1) { color: var(--vert); }
+.keywords li:nth-child(2) { color: var(--corail); margin: 26px 0 0 38%; }
+.keywords li:nth-child(3) { color: var(--vert-clair); margin: 40px 0 0 55%; }
+
+.collec { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 50px; align-items: center; padding-right: 10%; }
+.collec h2 { margin-top: 0; }
+.collec-visual { background: var(--anthracite); padding: 10px; }
+.collec-visual img, .collec-visual video { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.btn {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px;
+  background: var(--corail); color: #fff; font-weight: 700; border-radius: 3px;
+}
+.btn:hover { background: #e84545; color: #fff; text-decoration: none; }
+
+.mag-intro { max-width: 82%; }
+.mag-grid {
+  list-style: none; margin: 0; padding: 0 10% 0 0;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; align-items: start;
+}
+.mag-card a { display: block; background: var(--anthracite); padding: 10px; color: inherit; transition: transform .2s; }
+.mag-card a:hover { transform: translateY(-3px); text-decoration: none; }
+.mag-card img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.sticker {
+  display: inline-block; font-family: var(--font-texte); font-weight: 700;
+  text-shadow: 0 0 1px rgba(0,0,0,.3); color: #fff;
+}
+.mag-card .sticker { display: block; margin-top: 10px; padding: 6px 8px; text-align: center; font-size: 17px; line-height: 1.55; }
+.sticker-1 { background: var(--corail); }
+.sticker-2 { background: var(--orange); }
+.sticker-3 { background: var(--lime); color: #000; }
+.sticker-4 { background: var(--olive); }
+.sticker-5 { background: var(--prune); }
+
+
+/* ---------- Pied de page ---------- */
+.site-footer { background: var(--anthracite); color: #fff; padding: 46px 40px; }
+.site-footer-inner { max-width: 960px; margin: 0 auto; }
+.site-footer a { color: #fff; text-decoration: underline; }
+.site-footer a:hover { color: var(--bleu); }
+.site-footer-inner.with-photo { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 40px; align-items: center; }
+.footer-photo { width: 150px; }
+.site-footer .small { opacity: .75; margin: 1.6em 0 0; }
+
+/* =====================================================================
+   Le Mag' (numéros)
+   ===================================================================== */
+.numero-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 2em; }
+.numero-kicker .sticker { padding: 4px 14px; font-size: 15px; }
+.numero-date { color: var(--texte-doux); font-size: 15px; }
+.numero h2 { padding-bottom: .3em; border-bottom: 2px solid var(--sable); }
+.numero .auteur { background: var(--rose); padding: 22px 26px; margin: 2em 0; }
+.numero .auteur > :first-child { margin-top: 0; }
+.numero .auteur > :last-child { margin-bottom: 0; }
+.numero .auteur h3 { font-size: 18px; margin-top: 0; }
+.numero .source { color: var(--texte-doux); font-size: 15px; margin-top: -.4em; }
+.numero-nav { display: flex; justify-content: space-between; gap: 20px; margin-top: 4em; padding-top: 1.5em; border-top: 1px solid #e6e6e6; font-size: 15px; }
+.numero-nav .next { margin-left: auto; text-align: right; }
+
+/* =====================================================================
+   Collec'sons : liste et fiches
+   ===================================================================== */
+.collecsons-head { max-width: 1100px; margin: 0 auto; padding: 50px 40px 10px; }
+.collecsons-head h2 { margin: 0 0 .2em; font-size: 22px; font-weight: 500; }
+.collecsons-head .sub { font-family: var(--font-titre); font-size: 18px; margin: 0 0 1.2em; }
+.merci { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; margin: 2em 0; }
+.merci h3 { margin: 0; font-size: 18px; }
+.merci ul { list-style: none; margin: 0; padding: 0; columns: 4 8em; font-size: 15px; }
+
+.filters { max-width: 1100px; margin: 0 auto; padding: 10px 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+.filters button {
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  border: 1px solid #ccc; background: #fff; color: #333; padding: 6px 14px; border-radius: 20px; min-height: 36px;
+}
+.filters button[aria-pressed="true"] { background: var(--anthracite); border-color: var(--anthracite); color: #fff; }
+
+.cards { max-width: 1100px; margin: 0 auto; padding: 20px 40px 50px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 30px; }
+.card { background: #fff; display: flex; flex-direction: column; }
+.card[hidden] { display: none; }
+.card-img { display: block; background: var(--anthracite); padding: 6px; }
+.card-img img, .card-ph { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; }
+.card-ph { display: block; background: linear-gradient(135deg, var(--sable), var(--rose)); }
+.card-body { padding: 12px 2px 0; }
+.card-date { font-size: 13px; color: var(--texte-doux); margin: 0 0 .2em; }
+.card-title { font-size: 17px; margin: 0 0 .3em; line-height: 1.35; }
+.card-title a { color: #000; }
+.card-title a:hover { color: var(--bleu); }
+.card-tags { font-size: 13px; color: var(--bleu); margin: 0; }
+
+.howto { background: var(--rose); }
+.howto .content { padding-top: 50px; }
+.howto ol { counter-reset: step; list-style: none; padding: 0; }
+.howto ol > li { counter-increment: step; position: relative; padding-left: 52px; margin-bottom: 1.4em; }
+.howto ol > li::before {
+  content: counter(step); position: absolute; left: 0; top: 0;
+  width: 36px; height: 36px; border-radius: 50%; background: var(--anthracite); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+
+/* Fiche d'une Collec'son */
+.post-meta { font-size: 14px; color: var(--texte-doux); margin-bottom: 1.4em; }
+.post-author, .post-place, .post-class { color: var(--bleu); }
+.collecson .post-title { margin: 0 0 1em; font-size: 26px; font-weight: 400; }
+.audio { margin: 0 0 1.5em; }
+.audio audio { width: 100%; }
+.audio-missing { background: #fafafa; border: 1px dashed #ccc; padding: 12px 16px; font-size: 14px; color: var(--texte-doux); }
+.post-image img { width: 100%; margin: 0; }
+.back { margin-top: 3em; font-size: 15px; }
+
+/* Illustrations / galeries */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; margin: 2em 0; }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; margin: 0; aspect-ratio: 1; object-fit: cover; }
+
+/* =====================================================================
+   Petits écrans : la colonne devient un menu déroulant (comme OceanWP)
+   ===================================================================== */
+@media (max-width: 1100px) {
+  .mag-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .side, .home .side { position: static; width: auto; background-image: none; background-color: #e9e9e9; overflow: visible; }
+  .side::before { display: none; }
+  .side-inner { padding: 0; }
+  .side-logo { display: none; }
+  .side-nav { display: none; }
+  .side-nav.open { display: block; }
+  .side-nav a { color: var(--anthracite); text-shadow: none; background: #f4f4f4; }
+  .side-nav ul { border-color: #ddd; }
+  .side-nav li { border-color: #ddd; }
+  .wrap { display: flex; flex-direction: column; }
+  .wrap > .side { order: 2; }
+  .page { margin-left: 0; display: contents; }
+  .topbar { order: 1; justify-content: space-between; position: sticky; top: 0; z-index: 30; }
+  .page-header, main, .site-footer { order: 3; }
+  .topbar-brand { display: block; color: #fff; font-family: var(--font-titre); font-weight: 700; letter-spacing: .04em; }
+  .menu-toggle {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 40px;
+    background: none; border: 0; color: #fff; font: inherit; font-size: 14px; cursor: pointer; padding: 0 4px;
+  }
+  .burger, .burger::before, .burger::after { display: block; width: 20px; height: 2px; background: #fff; position: relative; }
+  .burger::before, .burger::after { content: ""; position: absolute; left: 0; }
+  .burger::before { top: -6px; }
+  .burger::after { top: 6px; }
+  .intro, .collec { grid-template-columns: 1fr; padding-right: 0; }
+  .band-stripe { background-image: none; }
+  .keywords { min-height: 0; margin-top: 0; }
+  .mag-grid { padding-right: 0; }
+  .mag-intro { max-width: none; }
+}
+@media (max-width: 600px) {
+  .band, .content, .collecsons-head, .cards, .filters { padding-left: 20px; padding-right: 20px; }
+  .page-header { padding: 24px 20px; }
+  .page-header-title { font-size: 22px; }
+  .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .mag-card .sticker { font-size: 14px; }
+  .site-footer-inner.with-photo { grid-template-columns: 1fr; }
+  .merci { grid-template-columns: 1fr; }
+  .keywords li:nth-child(2), .keywords li:nth-child(3) { margin-left: 0; margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* Ressources éducatives : vignettes cliquables */
+.ressources-educatives .content h2 { font-size: 20px; margin-top: 2.2em; }
+.ressources-educatives .content a > img { max-width: 260px; max-height: 200px; width: auto; margin: .4em 0; border: 6px solid var(--anthracite); }
+
+/* Carte « Au fil des sons » */
+.carte-intro { padding-bottom: 20px; }
+.legende { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; }
+.pastille { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #bbb; margin-right: 8px; vertical-align: -2px; }
+.pastille-benevoles { background: var(--corail); }
+.pastille-sya { background: #1261a0; }
+.carte-map { height: 70vh; min-height: 420px; margin: 0 40px 60px; border: 10px solid var(--anthracite); }
+.pop img { width: 100%; height: 130px; object-fit: cover; margin: 0 0 8px; }
+.pop p { margin: 6px 0; font-size: 13px; line-height: 1.5; }
+.pop strong, .pop a { display: block; }
+.pop strong { font-size: 15px; margin-bottom: 2px; }
+.pop a { font-weight: 700; margin-top: 6px; }
+@media (max-width: 600px) { .carte-map { margin: 0 0 40px; border-width: 6px 0; } }
+
+/* Module Écoacoustique */
+.sticker-lecon { background: var(--vert); }
+.module-list { list-style: none; counter-reset: m; padding: 0; margin: 2em 0; }
+.module-list li { counter-increment: m; border-bottom: 1px solid #e6e6e6; }
+.module-list a { display: grid; grid-template-columns: 44px 150px 1fr; gap: 12px; align-items: baseline; padding: 14px 4px; color: #000; }
+.module-list a::before { content: counter(m); font-family: var(--font-titre); font-size: 22px; font-weight: 300; color: var(--corail); }
+.module-list a:hover { background: #fafafa; text-decoration: none; }
+.module-type { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--texte-doux); }
+.module-title { font-family: var(--font-titre); font-size: 18px; }
+@media (max-width: 600px) { .module-list a { grid-template-columns: 34px 1fr; } .module-type { grid-column: 2; } .module-title { grid-column: 2; } }

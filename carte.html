@@ -1,0 +1,48 @@
+---
+title: "Au fil des sons : la carte"
+permalink: /carte/
+body_class: carte
+layout: default
+description: "Carte des cartes postales sonores de Geosons : enregistrements bénévoles et élèves de l’École Américaine de Rennes."
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<div class="content carte-intro">
+  <p><strong>« Au fil des sons »</strong> est un projet pédagogique qui vise à raconter l’environnement de manière sensible et créative, à travers une série de cartes postales sonores. Cliquez sur un point pour lire la carte postale et ouvrir sa page.</p>
+  <ul class="legende">
+    <li><span class="pastille pastille-benevoles"></span>Enregistrements bénévoles (Collec’sons)</li>
+    <li><span class="pastille pastille-sya"></span>École Américaine de Rennes (SYA France 2022-23)</li>
+  </ul>
+</div>
+<div id="carte" class="carte-map" role="region" aria-label="Carte des cartes postales sonores"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+  (function () {
+    var points = {{ site.data.carte | jsonify }};
+    var base = {{ site.baseurl | jsonify }};
+    var map = L.map('carte', { scrollWheelZoom: false });
+    L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+      maxZoom: 16,
+      attribution: 'Données © <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>, <a href="http://viewfinderpanoramas.org">SRTM</a> | Rendu © <a href="https://opentopomap.org">OpenTopoMap</a> (CC-BY-SA)'
+    }).addTo(map);
+    function esc(s) { var d = document.createElement('div'); d.textContent = s || ''; return d.innerHTML; }
+    var bounds = [];
+    points.forEach(function (p) {
+      var sya = p.groupe.indexOf('Rennes') !== -1;
+      var m = L.circleMarker([p.lat, p.lng], {
+        radius: 8, weight: 2, color: '#fff', fillOpacity: .95,
+        fillColor: sya ? '#1261a0' : '#ff5757'
+      }).addTo(map);
+      var html = '<div class="pop">';
+      if (p.image) html += '<img src="' + base + p.image + '" alt="" onerror="this.remove()">';
+      html += '<strong>' + esc(p.title) + '</strong>';
+      if (p.extrait) html += '<p>' + esc(p.extrait) + '</p>';
+      if (p.url) html += '<a href="' + base + p.url + '">Lire la carte postale →</a>';
+      html += '</div>';
+      m.bindPopup(html, { maxWidth: 280 });
+      bounds.push([p.lat, p.lng]);
+    });
+    // vue d'ensemble centrée sur la France, élargie à tous les points
+    map.fitBounds(bounds, { padding: [30, 30] });
+  })();
+</script>

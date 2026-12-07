@@ -1,0 +1,54 @@
+---
+layout: default
+title: Accueil
+body_class: home
+---
+<section class="band band-stripe">
+  <div class="band-inner intro">
+    <div>
+      <h2>Geosons</h2>
+      <p>Le bruissement des feuilles, le chant de l’oiseau porté au loin, le tintement du clocher, le grondement de la circulation… Autant de sons qui évoluent au fil de la journée, des saisons, des actions. Autant de sons qui reflètent les multiples interactions entre le monde vivant et son environnement.</p>
+    </div>
+    <ul class="keywords" aria-label="Thèmes">
+      <li>Ecologie sonore</li>
+      <li>Géopoétique</li>
+      <li>Education à la nature</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band-stripe" style="padding-top:0">
+  <div class="band-inner collec">
+    <div>
+      <h2>Les Collec’sons</h2>
+      <p>Invitation à l’écoute, <a href="{{ '/collecsons/' | relative_url }}"><strong>Collec’sons</strong></a> est un projet de collecte sonore collaborative. Explorez les milieux sonores près de chez vous. Restez à l’écoute partout où vous allez. Arrêtez-vous un moment pour enregistrer un échantillon du paysage sonore. Prenez le lieu en photo et contribuez à la collecte sonore en nous envoyant vos données !</p>
+      <p><a class="btn" href="{{ '/collecsons/' | relative_url }}">Écouter les Collec’sons</a></p>
+    </div>
+    <a class="collec-visual" href="{{ '/collecsons/' | relative_url }}" aria-label="Les Collec’sons">
+      <video src="{{ '/assets/img/site/video-accueil.webm' | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="Animation Geo.sons"></video>
+    </a>
+  </div>
+</section>
+
+<section class="band band-rose">
+  <div class="band-inner">
+    <h2>Le Mag’</h2>
+    <p class="mag-intro">Magazine éducatif informel autour des milieux sonores – Vous y trouverez des <strong>textes extraits d’essais, romans, poésies, fictions…</strong>, des <strong>exercices d’écoutes</strong>, des <strong>expériences scientifiques</strong> et des <strong>travaux scolaires</strong>, réalisés par les élèves de Sciences Environnementales de School Year Abroad.</p>
+  </div>
+</section>
+
+<section class="band band-stripe">
+  <div class="band-inner">
+    <ul class="mag-grid">
+      {%- assign numeros = site.mag | sort: "numero" %}
+      {%- for n in numeros %}
+      <li class="mag-card">
+        <a href="{{ n.url | relative_url }}">
+          <img src="{{ n.vignette | relative_url }}" alt="" loading="lazy">
+          <span class="sticker sticker-{{ n.numero }}">{{ n.title }} - {{ n.parution_courte }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

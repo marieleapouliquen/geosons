@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign is_collecson = false %}{% if page.categories contains "collecsons" %}{% assign is_collecson = true %}{% endif %}
+<article class="content post{% if is_collecson %} collecson{% endif %}">
+  <p class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{% include date-fr.html date=page.date %}</time>
+    {%- if page.contributeur %} · <span class="post-author">{{ page.contributeur }}</span>{% endif %}
+    {%- if page.lieu %} · <span class="post-place">{{ page.lieu }}</span>{% endif %}
+    {%- if page.classe %} · <span class="post-class">{{ page.classe }}</span>{% endif %}
+    {%- if page.theme %} · <span class="post-class">{{ page.theme }}</span>{% endif %}
+  </p>
+  {%- assign audio_ok = site.static_files | where: "path", page.audio | size %}
+  {%- if page.audio and audio_ok > 0 %}
+  {% include audio.html src=page.audio %}
+  {%- elsif page.audio %}
+  <p class="audio-missing">Enregistrement à remettre en ligne.</p>
+  {%- endif %}
+  {%- assign img_ok = 0 %}{% if page.image %}{% assign img_ok = site.static_files | where: "path", page.image | size %}{% endif %}
+  {%- if img_ok > 0 and is_collecson %}
+  <figure class="post-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" loading="lazy"></figure>
+  {%- endif %}
+  {{ content }}
+  <p class="back">
+    {%- if is_collecson %}<a href="{{ '/collecsons/' | relative_url }}">← Toutes les Collec’sons</a>
+    {%- else %}{% assign cat = page.categories | first %}<a href="{{ '/categorie/' | append: cat | append: '/' | relative_url }}">← Tous les travaux de la classe</a>{% endif %}
+  </p>
+</article>
