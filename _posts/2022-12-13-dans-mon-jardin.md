@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/clover.m4a
 image: /assets/img/posts/dans-mon-jardin/clover.png
 ---
-![]({{ '/assets/img/posts/dans-mon-jardin/clover.png' | relative_url }})
+![]({{ '/assets/img/posts/dans-mon-jardin/clover.png' | relative_url }}){: style="width: 273px"}
 
 
 

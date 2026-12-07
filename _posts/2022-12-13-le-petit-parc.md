@@ -14,7 +14,7 @@ image: /assets/img/posts/le-petit-parc/chrissy.png
 
 
 
-![]({{ '/assets/img/posts/le-petit-parc/chrissy.png' | relative_url }})
+![]({{ '/assets/img/posts/le-petit-parc/chrissy.png' | relative_url }}){: style="width: 220px"}
 
 
 

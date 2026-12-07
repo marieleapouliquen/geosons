@@ -10,7 +10,7 @@ Au IVe siècle avant notre ère, Aristote décrit le son comme une vibration mat
 
 En revanche, le fait que les sons sont plus ou moins aigus et que plusieurs sons puissent être entendus simultanément par l’oreille reste un mystère jusqu’au 17e siècle.
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-01.jpg' | relative_url }})  
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-01.jpg' | relative_url }}){: style="width: 515px"}  
 Source : vestibule-sonore.com ? /
 
 En 1678, le physicien Christian Huygens découvre la nature ondulatoire des phénomènes sonores et lumineux. Le son, tout comme la lumière, peut se décrire comme une onde caractérisée par sa fréquence, son intensité et sa vitesse de propagation dans le milieu ambiant.
@@ -35,15 +35,15 @@ Lorsqu’on frappe sur un diapason, ses branches se mettent à vibrer et émette
 
 Un son pur se décrit par une parfaite sinusoïde. La fréquence et la hauteur du son sont faciles à identifier. Mais, en réalité, la plupart des sons émis sont des sons complexes, c’est-à-dire constitués d’une multitude de sons purs.
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-03.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-03.png' | relative_url }}){: style="width: 505px"}
 
 Source : pinterest.com
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-04.jpg' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-04.jpg' | relative_url }}){: style="width: 408px"}
 
 **=**
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-05.jpg' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-05.jpg' | relative_url }}){: style="width: 367px"}
 
 © Belin Education/Humensis-2019
 
@@ -63,7 +63,7 @@ L’oreille humaine est sensible aux vibrations dont la fréquence est comprise 
 
 Les vibrations de 20 Hz sont transformées en signaux électriques dans la partie ___________ de la cochlée tandis que les vibrations de 20 000 Hz sont traduites dans la partie la plus _____________.
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-06.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-06.png' | relative_url }}){: style="width: 660px"}
 
 *Source image :* [*http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.2007.guiraud_j&part=136100*](http://theses.univ-lyon2.fr/documents/getpart.php?id=lyon2.2007.guiraud_j&part=136100)
 
@@ -93,7 +93,7 @@ I : Nerf auditif
 
 Pour résumer, le phénomène sonore peut se concevoir comme un processus en quatre temps : la mise en vibration de la source sonore et l’émission du signal, la propagation du son dans le milieu ambiant, son entrée dans l’oreille et la mise en vibration du tympan, pour finir avec la traduction du son en information par le cerveau.
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-07.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-07.png' | relative_url }}){: style="width: 754px"}
 
 Les aspects physiques et psychologiques de la communication acoustique  
 *(adapté de Your Ecosystem Listening Lab, Instructor’s Guide, fig. 1.1)*
@@ -113,7 +113,7 @@ Une pondération a été introduite dans le calcul du niveau sonore afin de rend
 - Choisissez “Microphone” puis “Niveau de bruit”. La valeur de l’intensité sonore moyenne captée par le microphone apparaît à l’écran.
 - Mesurez le niveau sonore de votre salle de classe, du jardin de l’école, de la cantine, de la rue de votre maison et de deux lieux de votre choix. Vous reporterez vos mesures et votre sensation auditive (confortable / inconfortable) dans le tableau ci-dessous.
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-08.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-08.png' | relative_url }}){: style="width: 345px"}
 
 *Image shutterstock*
 
@@ -125,6 +125,6 @@ Retrouvez le niveau sonore moyen des éléments suivants et la durée limite d�
 
 <table><thead><tr><th></th><th><p><strong>Niveau sonore (dB)</strong></p></th><th><p><strong>Risque pour l’audition (oui / non)<br/>Si oui, quelle est la durée d’exposition limite ?</strong></p></th></tr><tr><th><p><strong>Voix chuchotée</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Voix parlée </strong></p></th><th></th><th></th></tr><tr><th><p><strong>Voix criée</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Salle de classe</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Circulation</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Baladeurs audio</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Boîtes de nuit, bars, concerts</strong></p></th><th></th><th></th></tr><tr><th><p><strong>Sirènes et alarmes</strong></p></th><th></th><th></th></tr></thead></table>
 
-![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-09.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/son-et-perception-auditive/son-et-perception-auditive-09.png' | relative_url }}){: style="width: 694px"}
 
 Source : cochlea.org

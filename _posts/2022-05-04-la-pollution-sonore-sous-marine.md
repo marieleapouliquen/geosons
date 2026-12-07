@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/la-pollution-sonore-sous-marine/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -26,7 +26,7 @@ Le graphique ci-contre nous montre l’évolution de la vitesse des ondes sonore
 
 
 
-![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/elizabeth-hazel1.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/elizabeth-hazel1.png' | relative_url }}){: style="width: 538px"}
 
 
 
@@ -44,7 +44,7 @@ Le sonar envoie des fréquences sonores pour mesurer les distances et trouver le
 
 Des études montrent que les baleines cherchent à s’éloigner de ces sources de bruit assourdissantes. Mais toutes ces perturbations s’aggravent avec le temps et impactent la communication acoustiques des animaux et leur capacité de reproduction, de chasse et d’orientation.
 
-![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/elizabeth-hazel2.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-sous-marine/elizabeth-hazel2.png' | relative_url }}){: style="width: 443px"}
 
 
 

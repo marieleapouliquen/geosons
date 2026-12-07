@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/annie.m4a
 image: /assets/img/posts/au-bord-de-la-riviere/annie.png
 ---
-![]({{ '/assets/img/posts/au-bord-de-la-riviere/annie.png' | relative_url }})
+![]({{ '/assets/img/posts/au-bord-de-la-riviere/annie.png' | relative_url }}){: style="width: 175px"}
 
 
 

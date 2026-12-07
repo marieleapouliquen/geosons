@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -18,13 +18,13 @@ Les papillons monarques sont des papillons aux ailes oranges, noires et jaunes, 
 
 
 
-![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte5.png' | relative_url }})
+![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte5.png' | relative_url }}){: style="width: 226px"}
 
 
 
 Il y a cinq grands stades dans la  vie d’une chenille. Le premier est celui de l’éclosion : la chenille sort de l’œuf, son corps est alors vert pâle brillant et translucide et sa tête, noire. La chenille mange ce qu’il reste de son œuf puis commence à manger la plante hôte. Au deuxième stade, les premières rayures apparaissent sur son corps, de même qu’un triangle jaune se dessine sur la tête. Les deux paires de tentacules de la chenille commencent aussi à pousser. Au troisième stade, les tentacules sont plus longs et les rayures ou bandes sont plus distinctes. Au quatrième stade, des bandes blanches apparaissent sur le dos de la chenille. Finalement, à la fin du cinquième stade, la chenille a des bandes plus complexes et des petits pieds à côté de la tête.
 
-![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte2.png' | relative_url }})
+![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte2.png' | relative_url }}){: style="width: 267px"}
 
 
 
@@ -32,7 +32,7 @@ Une fois passés tous ces stades, la chenille se fait une coque, qu’on appelle
 
 Les papillons nés au printemps ou en été cherchent rapidement à se reproduire tandis que ceux nés en automne migrent d’abord vers le sud. C’est que l’hiver arrive et que les températures se rafraîchissent. Les papillons d’automne se dirigent vers les territoires du sud (Mexique) pour passer l’hiver.
 
-![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte3.png' | relative_url }})
+![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte3.png' | relative_url }}){: style="width: 544px"}
 
 
 
@@ -44,7 +44,7 @@ Ce son était diffusé à un niveau de 75-80 décibels, ce qui correspond au vol
 
 Grâce à ces expériences, les chercheurs ont découvert que les bruits forts peuvent accélérer le rythme des vaisseaux dorsaux des chenilles, l’équivalent du cœur chez les insectes. Comme le montre le graphique ci-dessous, l’exposition à court terme crée une augmentation de 16-17% de leur rythme cardiaque. L’augmentation que connaissent les chenilles est alors de la même ampleur que celle que connaissent les humains lorsqu’ils sont exposés à un facteur de stress, ce qui indique que cette réaction est basée sur le stress.
 
-![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte4.png' | relative_url }})
+![]({{ '/assets/img/posts/impacts-de-la-pollution-sonore-sur-les-papillons-monarques/claire-charlotte4.png' | relative_url }}){: style="width: 278px"}
 
 
 

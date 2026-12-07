@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/francie.m4a
 image: /assets/img/posts/chez-ma-famille-daccueil/francie.png
 ---
-![]({{ '/assets/img/posts/chez-ma-famille-daccueil/francie.png' | relative_url }})
+![]({{ '/assets/img/posts/chez-ma-famille-daccueil/francie.png' | relative_url }}){: style="width: 213px"}
 
 
 

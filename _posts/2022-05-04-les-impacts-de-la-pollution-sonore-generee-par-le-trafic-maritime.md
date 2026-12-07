@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,7 +20,7 @@ Le transport maritime, la navigation de plaisance et l’exploration énergétiq
 
 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/melody-julia1.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/melody-julia1.png' | relative_url }}){: style="width: 495px"}
 
 
 
@@ -38,7 +38,7 @@ Les baleines et les dauphins sont largement tributaires du son pour leurs foncti
 
 Des études ont montré que la pollution par les sonars blesse directement les baleines.
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/melody-julia2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/melody-julia2.png' | relative_url }}){: style="width: 323px"}
 
 
 
@@ -50,7 +50,7 @@ Ces études sismiques créent les bruits les plus forts détectables dans l’oc
 
 Une étude du *Centre des sciences environnementales* de l’université du Maryland a révélé qu’en raison du bruit de l’océan, les dauphins modifient leur mode de communication. Quand des biologistes marins ont installé des microphones sous-marins en 2016 dans l’océan Atlantique, ils ont découvert que les dauphins adaptaient leurs sons pour être entendus par-dessus la pollution sonore des bateaux. Plus précisément, ils ont trouvé que par rapport au niveau sonore habituel des dauphins, ils émettent désormais des sifflements à des fréquences plus élevées et moins complexes pendant les périodes de forte pollution sonore. Habituellement, les dauphins ont des langages très complexes, mais aujourd’hui, en raison de leur environnement très bruyant, ils émettent des sons beaucoup plus simples. Cette simplification des sons signifie que moins d’informations sont transmises aux autres dauphins, ce qui rend plus difficile l’accomplissement de leurs tâches quotidiennes de survie. 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/rideau-a-bulle.jpg' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-generee-par-le-trafic-maritime/rideau-a-bulle.jpg' | relative_url }}){: style="width: 482px"}
 
 
 

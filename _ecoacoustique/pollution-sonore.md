@@ -16,7 +16,7 @@ Au-delà du seuil des 85 dB, le son devient dangereux pour l’homme. Néanmoins
 
 On appelle **nuisance sonore** un son qui crée des dégâts de par son caractère répétitif ou son niveau trop élevé. Les bruits entrent dans cette catégorie lorsque leur niveau sonore dépasse 80 dB.
 
-![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-01.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-01.png' | relative_url }}){: style="width: 372px"}
 
 source : euractiv.fr
 
@@ -26,13 +26,13 @@ Les endroits les plus exposés à un niveau sonore élevé sont les alentours de
 
 **Pourcentage de la population exposée à un niveau excessif**
 
-![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-02.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-02.png' | relative_url }}){: style="width: 413px"}
 
 source : [Amplifon / GFK Eurisko](http://www.amplifon.ie/media/1559016/consensus_coping_with_noise_eng.pdf) <https://www.francetvinfo.fr/monde/environnement/environnement-sante-cout-social-comment-la-pollution-sonore-nous-gache-lavie_2184041.html>
 
 **Coût social de la pollution sonore en France en milliards d’euros**
 
-![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-03.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/pollution-sonore/pollution-sonore-03.png' | relative_url }}){: style="width: 447px"}
 
 En France, d’après le site bruit.fr, 7 millions de personnes vivent dans une zone exposée à un niveau de bruit supérieur à 65 dB et 3 millions de personnes seraient exposées à un niveau sonore supérieur à 85 dB sur leur lieu de travail. De fait, la surdité constitue la 4e maladie professionnelle.
 

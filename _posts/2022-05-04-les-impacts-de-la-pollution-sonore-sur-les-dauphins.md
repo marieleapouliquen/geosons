@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -18,7 +18,7 @@ La pollution sonore a de graves effets sur le monde entier. C’est ennuyeux pou
 
 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay1.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay1.png' | relative_url }}){: style="width: 223px"}
 
 
 
@@ -28,7 +28,7 @@ Le forage est l’une des causes les plus importantes de pollution sonore, mais 
 
 Dans une étude faite par Mongabay, les scientifiques ont observé ce qu’il se passe quand les dauphins sont lorsqu’ils sont exposés aux sons forts. Pour commencer, les scientifiques ont pris des dauphins en captivité pour pouvoir mieux contrôler l’essai et ont attaché une machine qui observe leurs ondes cérébrales. Ils ont joué des bruits forts et ont observé leurs réactions. Quand ils ont joué des bruits de plus que 203 décibels (c’est un bruit plus fort qu’un avion), les cérébrales des dauphins ne répondaient plus et alors les dauphins sont devenus temporairement sourds. Après, il a fallu environ 30 minutes pour que l’audition des dauphins revienne. Les bruits de 203 décibels sont très rares dans l’océan mais ça indique que le son a d’énormes conséquences sur les dauphins; les grands bruits de moins de 203 décibels peuvent encore avoir de graves effets sur le cerveau des dauphins. 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay2.png' | relative_url }}){: style="width: 492px"}
 
 
 
@@ -44,7 +44,7 @@ Dans une étude faite par Mongabay, les scientifiques ont observé ce qu’il se
 
 Tel qu’énoncé par Ocean Research & Conservation Association Ireland: *“Des estimations informées suggèrent que les niveaux de bruit des océans sont au moins 10 fois plus élevés aujourd’hui qu’ils ne l’étaient il y a quelques décennies.”* 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay3.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-dauphins/annika-kay3.png' | relative_url }}){: style="width: 212px"}
 
 
 

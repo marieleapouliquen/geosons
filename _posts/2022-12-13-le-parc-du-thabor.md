@@ -15,4 +15,4 @@ le 10 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/le-parc-du-thabor/julia.png' | relative_url }})
+![]({{ '/assets/img/posts/le-parc-du-thabor/julia.png' | relative_url }}){: style="width: 226px"}

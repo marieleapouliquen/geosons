@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/zibi.m4a
 image: /assets/img/posts/un-instant-a-noyal-chatillon/zibi.png
 ---
-![]({{ '/assets/img/posts/un-instant-a-noyal-chatillon/zibi.png' | relative_url }})
+![]({{ '/assets/img/posts/un-instant-a-noyal-chatillon/zibi.png' | relative_url }}){: style="width: 273px"}
 
 
 

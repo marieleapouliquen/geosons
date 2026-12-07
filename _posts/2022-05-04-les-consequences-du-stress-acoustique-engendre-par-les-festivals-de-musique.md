@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,7 +20,7 @@ Les festivals de musique, une activité qui existe depuis le milieu des années 
 
 
 
-![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor4.jpg' | relative_url }})
+![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor4.jpg' | relative_url }}){: style="width: 576px"}
 
 
 
@@ -30,7 +30,7 @@ Ce niveau incroyablement élevé n’est pas sain pour les humains ni les voisin
 
 Le festival Coachella est un exemple intéressant. Il se déroule chaque année en avril, à Indio, dans le désert de Californie. Une étude réalisée par la ville d’Indio en 2009 a montré que les voitures et le trafic local créaient plus de pollution dans la ville que les six jours du festival lui-même.Au fil du temps, des changements ont déjà été remarqués dans le comportement des oiseaux d’Indio (Université de Loyola Marymount), notamment au niveau de leur chant et dans leur choix de pollinisation, des changements qui pourraient être liés au festival lui-même.
 
-![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor2.png' | relative_url }}){: style="width: 349px"}
 
 
 
@@ -50,7 +50,7 @@ Bien que les études sur l’Ultra Music Festival se soient concentrées sur les
 
 Pour contribuer à remédier à la situation de pollution sonore créée par les festivals de musique, les particuliers et les grandes entreprises doivent s’impliquer davantage dans la recherche de solutions.
 
-![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor3.png' | relative_url }})
+![]({{ '/assets/img/posts/les-consequences-du-stress-acoustique-engendre-par-les-festivals-de-musique/raina-ayorkor3.png' | relative_url }}){: style="width: 323px"}
 
 
 

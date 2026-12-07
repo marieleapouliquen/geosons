@@ -10,7 +10,7 @@ Ces phénomènes sonores coexistent de façon ponctuelle, éphémère dans l’e
 
 Qu’on le veuille ou non, des signaux sonores nous parviennent en permanence. Parfois nous leur prêtons beaucoup d’attention (écoute focalisée). Parfois nous les entendons sans en être véritablement conscients (écoute périphérique).
 
-![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-01.jpg' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-01.jpg' | relative_url }}){: style="width: 395px"}
 
 *source : https://www.nsta.org/connected-science-learning/*
 
@@ -62,7 +62,7 @@ Quelle catégorie de son prédomine ?
 
 Nous allons maintenant distinguer les sons en fonction de leur volume sonore mais aussi de leur caractère plus ou moins agréable. Placez les sons entendus précédemment dans les deux grilles suivantes.
 
-![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-02.png' | relative_url }}) ![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-03.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-02.png' | relative_url }}){: style="width: 403px"} ![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-03.png' | relative_url }}){: style="width: 403px"}
 
 **Exercice 4**
 
@@ -70,7 +70,7 @@ D’où proviennent les sons de notre environnement ? Sont-ils plutôt près de 
 
 Pour le déterminer, nous allons représenter la situation de façon spatiale. L’étoile symbolise votre position et les cercles concentriques, la distance entre vous et la source sonore. Placez les sons que vous émettez dans le plus petit cercle puis reportez les autres sons en fonction de la distance et de la direction dont ils proviennent.
 
-![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-04.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-04.png' | relative_url }}){: style="width: 581px"}
 
 **Exercice 5**
 
@@ -84,7 +84,7 @@ Le dessin ci-contre est un exemple de cartographie sonore d’un petit village s
 
 ………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………………
 
-![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-05.png' | relative_url }})  
+![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-05.png' | relative_url }}){: style="width: 547px"}  
 Dessin de R.M. Schaffer - source : <https://sonicagents.wordpress.com/the-soundscape/>
 
 **A votre tour !**
@@ -93,7 +93,7 @@ Dessin de R.M. Schaffer - source : <https://sonicagents.wordpress.com/the-sounds
 
 La carte sonore est un exercice d’expression. Soyez créatif ! Vous pouvez imaginer des pictogrammes pour représenter les différents sons, mettre des éléments en couleur mais n’oubliez pas d’indiquer la signification des symboles et des couleurs utilisées.
 
-![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-06.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/environnement-sonore/environnement-sonore-06.png' | relative_url }}){: style="width: 109px"}
 
 **Bilan d’expérience**
 

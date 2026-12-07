@@ -14,7 +14,7 @@ image: /assets/img/posts/la-voliere/linda.png
 
 
 
-![]({{ '/assets/img/posts/la-voliere/linda.png' | relative_url }})
+![]({{ '/assets/img/posts/la-voliere/linda.png' | relative_url }}){: style="width: 228px"}
 
 
 

@@ -15,4 +15,4 @@ image: /assets/img/posts/la-ville-en-sommeil/lucie.png
 
 
 
-![]({{ '/assets/img/posts/la-ville-en-sommeil/lucie.png' | relative_url }})
+![]({{ '/assets/img/posts/la-ville-en-sommeil/lucie.png' | relative_url }}){: style="width: 191px"}

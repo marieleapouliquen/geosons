@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,13 +20,13 @@ Dr. Ryan Day, de l’*Institut d’Etudes Marines et Antarctiques*,  dit que *�
 
 
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara1.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara1.png' | relative_url }}){: style="width: 206px"}
 
 
 
 La pollution sonore cause partout des dommages à beaucoup d’animaux. Selon le Center for Biological Diversity, les bruits les plus forts de l’océan proviennent du sonar militaire, du transport industriel, et de l’exploration pétrolière. *“Ce déferlement de bruit, qui dépasse de loin les limites de sécurité fixées par la marine pour les humains, peut avoir un effet dévastateur sur les espèces marines.”* (Center for Biological Diversity).
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara2.png' | relative_url }}){: style="width: 673px"}
 
 
 
@@ -40,7 +40,7 @@ Les chercheurs ont fait une série d’expériences pour étudier les effets de 
 
 Un exemple d’expérience est de placer plusieurs homards dans des casiers à homard dans l’océan pendant qu’un navire sismique s’approchait d’eux et tirait le pistolet à air sismique une fois toutes les 11,6 secondes. Le bruit ambiant sur le site variait de 84 à 125 dB.
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara3.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara3.png' | relative_url }}){: style="width: 404px"}
 
 
 
@@ -48,7 +48,7 @@ Le dommage se produit tout de suite au moment de l’exposition. Ils ont trouvé
 
 De plus, le réflexe de redressement a été évalué en mesurant le temps mis par les homards pour revenir à une position dorsale vers le haut après avoir été placés ventre vers le haut dans un bac d’eau de mer. Les homards exposés ont mis 120 % plus de temps à revenir à la bonne position. Il est clair que des dommages au statocyste et à ses poils compromettent leur capacité à moduler la nage médiée par le retournement de la queue pour maintenir une position corporelle correcte et aussi affecter leur capacité à prendre des décisions.
 
-![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara4.png' | relative_url }})
+![]({{ '/assets/img/posts/les-impacts-de-la-pollution-sonore-sur-les-homards/evy-viara4.png' | relative_url }}){: style="width: 680px"}
 
 
 

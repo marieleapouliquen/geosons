@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -24,7 +24,7 @@ Les passereaux sont des petits oiseaux que l’on peut trouver dans les forêts 
 
 
 
-![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela1.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela1.png' | relative_url }}){: style="width: 271px"}
 
 
 
@@ -32,13 +32,13 @@ Les passereaux sont des petits oiseaux que l’on peut trouver dans les forêts 
 
 La pollution sonore peut créer un stress chronique chez les oiseaux et affecter leurs interférences cognitives, c’est-à-dire leurs habitudes, leur physiologie générale et leur succès reproductif **(9)**. Ensuite la pollution sonore affecte leur comportement, leur forme physique, leur croissance… Les scientifiques ont montré que le bruit constant peut former un *“couverture acoustique”* qui étouffe les signaux sonores qui viennent des oiseaux. Or les oiseaux ont besoin de signaux sonores pour détecter leurs prédateurs, et leurs propres espèces **(10)**. La pollution sonore affecte donc de nombreux aspects de la vie des oiseaux.
 
-![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela2.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela2.png' | relative_url }}){: style="width: 611px"}
 
 
 
 Quand il y a plus de bruit, il peut être plus difficile pour l’oiseau de se concentrer sur la chasse. Mais quand il y a moins de bruit, l’oiseau peut facilement trouver sa nourriture et survivre. C’est une histoire différente pour le grillon, la proie de l’oiseau. Quand il y a plus de pollution sonore, il y a moins d’oiseaux. Avec moins d’oiseaux, les grillons peuvent survivre comme ils ne sont pas mangés. Mais quand il y a moins de bruit, il y a plus d’oiseaux donc les grillons sont plus en danger. 
 
-![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela3.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-le-trafic-routier-affecte-t-il-les-passereaux/adriana-michaela3.png' | relative_url }}){: style="width: 686px"}
 
 
 

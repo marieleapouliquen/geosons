@@ -38,4 +38,4 @@ le 11 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/quand-vient-la-nuit/eliza.png' | relative_url }})
+![]({{ '/assets/img/posts/quand-vient-la-nuit/eliza.png' | relative_url }}){: style="width: 384px"}

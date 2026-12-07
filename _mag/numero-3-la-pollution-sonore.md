@@ -24,7 +24,7 @@ Les nuisances sonores peuvent gravement impacter la santé des populations, se t
 
 
 
-![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/euractiv.jpg' | relative_url }})
+![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/euractiv.jpg' | relative_url }}){: style="width: 203px"}
 
 
 
@@ -78,11 +78,11 @@ Vous pouvez évaluer le niveau sonore de votre environnement votre téléphone p
 
 Vous pouvez désormais mesurer le niveau sonore comme les acousticiens. Amusez-vous à comparer des mesures réalisées en différents lieux (parcs, salle de classe, restaurant, rue passante… ). Reporterez vos mesures et votre sensation auditive (confortable / inconfortable) dans un tableau comme ci-dessous.
 
-![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/Image-from-iOS-9-788x1024-1.jpg' | relative_url }})
+![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/Image-from-iOS-9-788x1024-1.jpg' | relative_url }}){: style="width: 170px"}
 
 
 
-![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/tableau-son.png' | relative_url }})
+![]({{ '/assets/img/posts/numero-3-la-pollution-sonore/tableau-son.png' | relative_url }}){: style="width: 648px"}
 
 
 

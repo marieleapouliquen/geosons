@@ -6,6 +6,7 @@ contributeur: "Marie-Léa Pouliquen"
 lieu: "Bretagne"
 audio: /assets/audio/herons.wav
 image: /assets/img/posts/colonie-de-herons-blancs-roscoff/IMG_0506-scaled.jpg
+image_max: 265
 tags: ["Bretagne", "Marie-Léa Pouliquen"]
 ---
-![]({{ '/assets/img/posts/colonie-de-herons-blancs-roscoff/DSCF0507-1024x683.jpg' | relative_url }})
+![]({{ '/assets/img/posts/colonie-de-herons-blancs-roscoff/DSCF0507-1024x683.jpg' | relative_url }}){: style="width: 545px"}

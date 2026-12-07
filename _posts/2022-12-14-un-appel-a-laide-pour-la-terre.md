@@ -41,4 +41,4 @@ le 13 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/un-appel-a-laide-pour-la-terre/vivian.png' | relative_url }})
+![]({{ '/assets/img/posts/un-appel-a-laide-pour-la-terre/vivian.png' | relative_url }}){: style="width: 228px"}

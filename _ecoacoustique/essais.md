@@ -9,7 +9,7 @@ de l’Ecole Américaine de Rennes**
 
 ![]({{ '/assets/img/ecoacoustique/essais/essais-01.jpg' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/essais/essais-02.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/essais/essais-02.png' | relative_url }}){: style="width: 195px"}
 
 | Une production écrite réalisée par les classes de Sciences Environnementales de Marie-Léa Pouliquen-Grant, *professeure de Sciences Environnementales, School Year Abroad France, 2021-22* |
 | --- |

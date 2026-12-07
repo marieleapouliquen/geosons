@@ -16,15 +16,15 @@ Les parcs naturels et urbains sont des endroits où l’on peut échapper au tum
 
 ![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-01.png' | relative_url }}) ![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-02.jpg' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-03.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-03.png' | relative_url }}){: style="width: 755px"}
 
 ![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-04.png' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-05.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-05.png' | relative_url }}){: style="width: 614px"}
 
 ![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-06.png' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-07.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-07.png' | relative_url }}){: style="width: 564px"}
 
 **Pour aller plus loin**
 
@@ -34,7 +34,7 @@ Les parcs naturels et urbains sont des endroits où l’on peut échapper au tum
 
 *Nous nous sommes entretenus avec Eulalia Peris, experte en bruit ambiant auprès de l’Agence européenne pour l’environnement, au sujet des principales conclusions du rapport publié en début de mois par l’AEE et intitulé «Environmental noise in Europe — 2020» (Le bruit dans l’environnement en Europe — 2020).*
 
-![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-08.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/a-l-ecoute-de-ma-ville/a-l-ecoute-de-ma-ville-08.png' | relative_url }}){: style="width: 379px"}
 
 source : euractiv.fr
 

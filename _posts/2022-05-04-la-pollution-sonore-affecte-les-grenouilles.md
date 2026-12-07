@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -18,7 +18,7 @@ La pollution sonore est un danger invisible. On ne la voit pas, mais elle est n�
 
 
 
-![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/fatou-polly1.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/fatou-polly1.png' | relative_url }}){: style="width: 190px"}
 
 
 
@@ -30,7 +30,7 @@ Les grenouilles sont particulièrement vulnérables au bruit car elles dépenden
 
 Tennessen dit aussi que: *“l’exposition au bruit a également affecté la fonction immunitaire des grenouilles des sites calmes, en augmentant le nombre d’un type de globules blancs appelés monocytes, une indication d’une réponse immunitaire au bruit”.* Il semble que les grenouilles des étangs bruyants se soient adaptées à la pollution sonore, mais ce n’est pas nécessairement une bonne chose; si leur niveau de stress est réduit, elles ne peuvent pas réagir aux prédateurs. Dans cette affirmation, Tennessen est soutenue par Thierry Lengagne, co- auteur d’une étude faite à Université de Lyon, au sujet du bruit sur le trafic routier, *“le stress permet de s’adapter très rapidement à une situation particulière. Mais s’il s’installe dans la durée, l’organisme commence à dérailler.”*
 
-![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/fatou-polly2.png' | relative_url }})
+![]({{ '/assets/img/posts/la-pollution-sonore-affecte-les-grenouilles/fatou-polly2.png' | relative_url }}){: style="width: 404px"}
 
 
 

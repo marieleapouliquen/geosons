@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,11 +20,11 @@ La plupart des pieuvres habitent près des fonds des océans où ils peuvent fac
 
 
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia1.png' | relative_url }})
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia1.png' | relative_url }}){: style="width: 249px"}
 
 
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia2.png' | relative_url }}){: style="width: 173px"}
 
 
 
@@ -40,7 +40,7 @@ Dans le groupe témoin (c), la structure et les membranes sont claires tandis qu
 
 Les blessures de cet organisme sont évidentes et affectent gravement leur corps physique et leur manière de vivre. Il y a une mortalité élevée parmi les céphalopodes à cause de la pollution sonore.
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia3.png' | relative_url }})
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia3.png' | relative_url }}){: style="width: 290px"}
 
 
 
@@ -48,7 +48,7 @@ Afin de mieux comprendre ce taux de mortalité et ces blessures, Michel André, 
 
 Selon WordsSideKick.com, *“Les cellules ciliées étaient rompues et parfois totalement absentes. Les fibres nerveuses qui transmettent les signaux des cellules ciliées étaient gonflées. Dans certains cas, il y avait des lésions et des trous dans les surfaces sensorielles des statocystes.”* Comme les statocystes sont responsables de l’équilibre et de l’orientation spatiale des octopus, il est très probable que ces dégâts affectent la capacité de ces organismes à se déplacer dans leur environnement, à chasser et à s’échapper des prédateurs. Même si les céphalopodes sont des organismes peu connus par les scientifiques, cette expérience est un grand avancement et laisse les scientifiques avec des preuves que la pollution sonore affecte gravement les octopus. Les chercheurs ont aussi beaucoup de questions. Ils se demandent par-exemple si la pollution sonore affecte tout le tissu de ces organismes.
 
-![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia4.png' | relative_url }})
+![]({{ '/assets/img/posts/les-effets-de-la-pollution-sonore-sur-les-pieuvres/katarina-julia4.png' | relative_url }}){: style="width: 544px"}
 
 
 

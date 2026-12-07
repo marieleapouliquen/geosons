@@ -13,4 +13,4 @@ le 11 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/le-grand-jardin-du-thabor-2/jude-soundcard.png' | relative_url }})
+![]({{ '/assets/img/posts/le-grand-jardin-du-thabor-2/jude-soundcard.png' | relative_url }}){: style="width: 178px"}

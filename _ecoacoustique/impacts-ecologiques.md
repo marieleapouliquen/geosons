@@ -26,7 +26,7 @@ La communication acoustique joue un rôle écologique essentiel mais les bruits 
 
 *Les Mésanges charbonnières aux Pays-Bas développent cette plasticité vocale qui leur permet de trouver des partenaires sexuels aussi bien en ville qu’à la campagne. L’intensité sonore de leur chant passe de 42 dB dans les zones résidentielles à 63 dB près d’une autoroute; la fréquence varie alors de 2.8 à 3.8 kHz.”*
 
-*![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-01.jpg' | relative_url }})*
+*![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-01.jpg' | relative_url }}){: style="width: 375px"}*
 
 *Image issue de https://www.leparisien.fr/societe/*
 
@@ -65,7 +65,7 @@ de l’Ecole Américaine de Rennes - Mai 2022*
 
 La pollution sonore est principalement générée par les activités humaines. Bruit des voitures, des motos, des camions, des avions, des cargos mais aussi des chantiers... Cette cacophonie génère du stress chez les humains et au sein des autres espèces animales, qu'elles soient terrestres ou marines. Passé un certain seuil d’intensité, le son risque même d’engendrer des effets plus graves, comme la perte irréversible d’audition, l’incapacité de communiquer avec ses pairs, la désorientation… mettant en péril la survie de nombreuses populations.
 
-**![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-02.jpg' | relative_url }})![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-03.jpg' | relative_url }})**
+**![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-02.jpg' | relative_url }}){: style="width: 484px"}![]({{ '/assets/img/ecoacoustique/impacts-ecologiques/impacts-ecologiques-03.jpg' | relative_url }}){: style="width: 409px"}**
 
 Consignes
 

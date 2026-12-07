@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/les-baleines-des-grandes-dames-menacees/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,7 +20,7 @@ Les baleines ont le sang chaud et peuvent nager très vite  mais elles ne sont 
 
 
 
-![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/julia-melody1.jpg' | relative_url }})
+![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/julia-melody1.jpg' | relative_url }}){: style="width: 404px"}
 
 
 
@@ -32,7 +32,7 @@ L’écholocalisation est la “*façon dont certains animaux émettent des sons
 
 Les baleines émettent aussi des signaux sonores pour communiquer entre elles. Elles forment des ‘unités’ sociales, et chaque ‘unité’ peut avoir un chant complètement différent d’une autre !
 
-![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie2.png' | relative_url }})
+![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie2.png' | relative_url }}){: style="width: 257px"}
 
 
 
@@ -44,11 +44,11 @@ Une baleine située à moins de 500 mètres d’une de ces machines risque de su
 
 Dans d’autres cas, les baleines prennent peur et fuient l’environnement à grande vitesse. Elles remontent à la surface de l’eau, mais le traumatisme acoustique cause une perte de repères qui occulte leur capacité de plongée. Prises de douleurs, elles se laissent échouer sur une plage.
 
-![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie3.png' | relative_url }})
+![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie3.png' | relative_url }}){: style="width: 501px"}
 
 
 
-![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie4.png' | relative_url }})
+![]({{ '/assets/img/posts/les-baleines-des-grandes-dames-menacees/juliette-mimie4.png' | relative_url }}){: style="width: 489px"}
 
 
 

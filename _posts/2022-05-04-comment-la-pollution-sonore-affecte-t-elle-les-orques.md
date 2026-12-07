@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu océanique"]
 ---
-![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -16,7 +16,7 @@ Elèves SYA promotion 2022
 
 
 
-![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan1.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan1.png' | relative_url }}){: style="width: 404px"}
 
 
 
@@ -30,7 +30,7 @@ Le  bruit  des  navires  qui  passent  peut  être  dérangeant  pour 
 
 Les cétacés ont des langues différentes avec des vocabulaires différents, des habitudes de vocalisation différentes, et ils émettent des sons différents. Les baleines à dents produisent une variété de sons en déplaçant l’air entre les espaces d’air ou les sinus de la tête.
 
-![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan2.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan2.png' | relative_url }}){: style="width: 306px"}
 
 
 
@@ -42,7 +42,7 @@ En  plus,  les  orques  désorientées  peuvent  également  nager  hors
 
 Un  habitat  critique  pour  eux  est  l’habitat  des  résidents  du  Sud;  cet  habitat  est  une  zone essentielle  à  la  survie  et  au  rétablissement  des  orques. Mais, il y a beaucoup  de  perturbations sonores dans cet habitat. Dans cet habitat, il y a le trafic maritime, comme les navires commerciaux,  et  les  navires  d’observation  des  orques  de  tous  types,  commerciaux  et  récréatifs. 
 
-![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan3.png' | relative_url }})
+![]({{ '/assets/img/posts/comment-la-pollution-sonore-affecte-t-elle-les-orques/hannah-keevan3.png' | relative_url }}){: style="width: 341px"}
 
 
 

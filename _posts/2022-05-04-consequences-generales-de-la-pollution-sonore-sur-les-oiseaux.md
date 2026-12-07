@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,7 +20,7 @@ Premièrement, la pollution sonore se manifeste quand une personne ou un animal 
 
 
 
-![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia1.png' | relative_url }})
+![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia1.png' | relative_url }}){: style="width: 299px"}
 
 
 
@@ -30,7 +30,7 @@ Pour les oiseaux, les répercussions sont aussi nombreuses. Prenons l’exemple 
 
 Le bruit impacte aussi la reproduction. Une étude a montré que les oiseaux qui habitent dans les quartiers bruyants, produisent moins d’œufs. Cela entraîne une baisse du succès de la reproduction pour les oiseaux. Une baisse du succès de la reproduction pour les oiseaux peut causer un déplacement de la population.
 
-![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia2.png' | relative_url }})
+![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia2.png' | relative_url }}){: style="width: 262px"}
 
 
 
@@ -48,7 +48,7 @@ On peut aussi planter des arbres car ceux-ci contribuent à absorber le bruit. U
 
 Enfin, il y a beaucoup de solutions qui sont faciles et les autres qui ne sont pas vraiment faciles. Si on réussit à réduire notre bruit excessif, on pourrait aider tous les animaux, y compris les oiseaux. En aidant les oiseaux, on aide l’environnement et l’écosystème aussi. Même s’il ya des solutions plus difficile, on peut faire de notre mieux pour réduire la pollution sonore parce que tout compte.
 
-![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia3.png' | relative_url }})
+![]({{ '/assets/img/posts/consequences-generales-de-la-pollution-sonore-sur-les-oiseaux/emma-julia3.png' | relative_url }}){: style="width: 430px"}
 
 
 

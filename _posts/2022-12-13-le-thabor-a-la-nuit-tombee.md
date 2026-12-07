@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/andre.m4a
 image: /assets/img/posts/le-thabor-a-la-nuit-tombee/andre.png
 ---
-![]({{ '/assets/img/posts/le-thabor-a-la-nuit-tombee/andre.png' | relative_url }})
+![]({{ '/assets/img/posts/le-thabor-a-la-nuit-tombee/andre.png' | relative_url }}){: style="width: 229px"}
 
 
 

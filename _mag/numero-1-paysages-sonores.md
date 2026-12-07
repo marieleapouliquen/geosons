@@ -57,7 +57,7 @@ We’re invited to receive messages not only from the composer and the performer
 
 
 
-![]({{ '/assets/img/posts/numero-1-paysages-sonores/jla.png' | relative_url }})
+![]({{ '/assets/img/posts/numero-1-paysages-sonores/jla.png' | relative_url }}){: style="width: 376px"}
 
 
 
@@ -72,7 +72,7 @@ Né en 1953, John Luther Adams est un compositeur américain dont la musique s�
 
 "For me music is a lifelong journey of exploration that has led me from the songs of birds and landscape painting in tones, to elemental noise and making music out of doors. Throughout this journey, "place" and "space" have been constant touchstones.
 
-![]({{ '/assets/img/posts/numero-1-paysages-sonores/john_luther_adams_MW_770_436_70_s.jpg' | relative_url }})
+![]({{ '/assets/img/posts/numero-1-paysages-sonores/john_luther_adams_MW_770_436_70_s.jpg' | relative_url }}){: style="width: 44px"}
 
 
 

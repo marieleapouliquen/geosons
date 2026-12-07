@@ -6,6 +6,7 @@ contributeur: "Julie V.R"
 lieu: "Mexique"
 audio: /assets/audio/cps.chichenitza.m4a
 image: /assets/img/posts/aux-pieds-du-chichen-itza/chicken-itza.png
+image_max: 234
 tags: ["Julie V.R", "Mexique"]
 ---
 Au Mexique, même en décembre, c’est trop chaud et le temps est moite. Il faut dire aussi que la pluie tropicale à Chichen Itza est imprévisible. 

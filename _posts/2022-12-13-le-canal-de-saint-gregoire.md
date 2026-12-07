@@ -15,4 +15,4 @@ le 11 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/le-canal-de-saint-gregoire/tracy.png' | relative_url }})
+![]({{ '/assets/img/posts/le-canal-de-saint-gregoire/tracy.png' | relative_url }}){: style="width: 295px"}

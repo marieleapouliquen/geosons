@@ -15,4 +15,4 @@ le 12 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/linspiration-a-portee-de-main/maren.png' | relative_url }})
+![]({{ '/assets/img/posts/linspiration-a-portee-de-main/maren.png' | relative_url }}){: style="width: 373px"}

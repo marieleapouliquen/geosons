@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/HopeB-Enviro-Postcard-recording-2.m4a
 image: /assets/img/posts/a-ma-fenetre/hopeB-soundcard-scaled-1-1536x2048.jpeg
 ---
-![]({{ '/assets/img/posts/a-ma-fenetre/hopeB-soundcard-scaled-1-1536x2048.jpeg' | relative_url }})
+![]({{ '/assets/img/posts/a-ma-fenetre/hopeB-soundcard-scaled-1-1536x2048.jpeg' | relative_url }}){: style="width: 405px"}
 
 
 

@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -22,7 +22,7 @@ Pour lutter contre la pollution sonore dans les villes, on peut commencer par am
 
 
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby1.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby1.png' | relative_url }}){: style="width: 296px"}
 
 
 
@@ -36,7 +36,7 @@ L’aménagement des espaces verts combiné aux propriétés et attributs des vo
 
 Selon une étude portée par la Commission Européenne, la végétalisation des murs et des toits adoucit l’environnement urbain. De plus, c’est une technique naturelle et relativement peu coûteuse, par rapport aux techniques utilisant des matériaux fabriqués. Cette méthode présente donc de nombreux avantages.
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby2.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby2.png' | relative_url }}){: style="width: 404px"}
 
 
 
@@ -54,11 +54,11 @@ De façon générale, à l’aide d’un matériau plus fibreux le bruit est mie
 
 Les absorbants poreux peuvent être des matériaux fibreux ou des mousses à cellules ouvertes. Les matériaux fibreux absorbent le bruit quand les fibres sont touchées par les ondes, ils se plient et dégagent de la chaleur.
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby3.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby3.png' | relative_url }}){: style="width: 226px"}
 
 
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby4.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby4.png' | relative_url }}){: style="width: 219px"}
 
 
 
@@ -80,11 +80,11 @@ Ce programme à choisi quelques problèmes à changer comme “*les chevrons de 
 
 Une autre solution, *“The Ring”,* a été proposée par l’Université de Boston.Il s’agit d’un anneau avec des trous dans une forme spécifique qui peut perturber les ondes sonores et limiter le bruit. Le cercle est attaché à l’arrière du moteur.
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby5.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby5.png' | relative_url }}){: style="width: 404px"}
 
 
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby6.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby6.png' | relative_url }}){: style="width: 351px"}
 
 
 
@@ -92,7 +92,7 @@ Dans les voitures, les changements sont plus législatifs. À cause de toutes le
 
 L’UE a fait quelques changements, sur les types de pneu que l’on peut utiliser, les lois pour les voitures électriques qui doivent être plus silencieuses, et les lois qui contrôlent la façon dont on peut conduire. 
 
-![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby7.png' | relative_url }})
+![]({{ '/assets/img/posts/quelles-solutions-techniques-pour-lutter-contre-la-pollution-sonore/tamzen-ariadna-gaby7.png' | relative_url }}){: style="width: 708px"}
 
 
 

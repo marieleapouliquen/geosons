@@ -6,6 +6,7 @@ contributeur: "Marie-Léa Pouliquen"
 lieu: "Auvergne-Rhône-Alpes"
 audio: /assets/audio/Parc-de-la-Tete-dOr.m4a
 image: /assets/img/posts/promenade-dans-la-roseraie-lyon/IMG-0853-1536x2048.jpg
+image_max: 566
 tags: ["Auvergne-Rhône-Alpes", "Marie-Léa Pouliquen"]
 ---
 6 mai 2023

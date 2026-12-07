@@ -34,7 +34,7 @@ Alexandre Lacroix est un écrivain et journaliste français. Il dirige actuelle
 
 
 
-![]({{ '/assets/img/posts/numero-2-ecouter-son-environnement/Image-from-iOS-5-300x225-1.jpg' | relative_url }})
+![]({{ '/assets/img/posts/numero-2-ecouter-son-environnement/Image-from-iOS-5-300x225-1.jpg' | relative_url }}){: style="width: 221px"}
 
 
 

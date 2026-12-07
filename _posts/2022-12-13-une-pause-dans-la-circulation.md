@@ -6,7 +6,7 @@ classe: "Élèves de SYA, 2023"
 audio: /assets/audio/nicole.m4a
 image: /assets/img/posts/une-pause-dans-la-circulation/nicole.png
 ---
-![]({{ '/assets/img/posts/une-pause-dans-la-circulation/nicole.png' | relative_url }})
+![]({{ '/assets/img/posts/une-pause-dans-la-circulation/nicole.png' | relative_url }}){: style="width: 223px"}
 
 
 

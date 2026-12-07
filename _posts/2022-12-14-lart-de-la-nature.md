@@ -28,4 +28,4 @@ image: /assets/img/posts/lart-de-la-nature/matthew.png
 
 
 
-![]({{ '/assets/img/posts/lart-de-la-nature/matthew.png' | relative_url }})
+![]({{ '/assets/img/posts/lart-de-la-nature/matthew.png' | relative_url }}){: style="width: 290px"}

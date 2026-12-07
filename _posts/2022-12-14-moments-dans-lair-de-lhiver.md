@@ -42,4 +42,4 @@ un endroit pour s’échapper, pour trouver la clarté.*
 
 
 
-![]({{ '/assets/img/posts/moments-dans-lair-de-lhiver/ailanni.png' | relative_url }})
+![]({{ '/assets/img/posts/moments-dans-lair-de-lhiver/ailanni.png' | relative_url }}){: style="width: 266px"}

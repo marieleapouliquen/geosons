@@ -13,8 +13,8 @@ le 12 décembre 2022
 
 
 
-![]({{ '/assets/img/posts/le-parc-de-pace/nameel2.png' | relative_url }})
+![]({{ '/assets/img/posts/le-parc-de-pace/nameel2.png' | relative_url }}){: style="width: 324px"}
 
 
 
-![]({{ '/assets/img/posts/le-parc-de-pace/nameel.png' | relative_url }})
+![]({{ '/assets/img/posts/le-parc-de-pace/nameel.png' | relative_url }}){: style="width: 228px"}

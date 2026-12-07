@@ -8,7 +8,7 @@ source: "SYA22 3. FW A l_écoute de ma ville.docx"
 
 ![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-02.png' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-03.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-03.png' | relative_url }}){: style="width: 443px"}
 
 Les consignes
 
@@ -82,7 +82,7 @@ D’où proviennent les sons que vous entendez ? Les sources sonores sont-elles 
 
 **Notez vos observations sur le schéma ci-contre. L’étoile symbolise votre position et les cercles concentriques représentent la distance à la source sonore.**
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-04.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-04.png' | relative_url }}){: style="width: 599px"}
 
 **Vos impressions personnelles**
 
@@ -122,7 +122,7 @@ D’où proviennent les sons que vous entendez ? Les sources sonores sont-elles 
 
 **Notez vos observations sur le schéma ci-contre. L’étoile symbolise votre position et les cercles concentriques représentent la distance à la source sonore.**
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-05.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-05.png' | relative_url }}){: style="width: 599px"}
 
 **Vos impressions personnelles**
 
@@ -162,7 +162,7 @@ D’où proviennent les sons que vous entendez ? Les sources sonores sont-elles 
 
 **Notez vos observations sur le schéma ci-contre. L’étoile symbolise votre position et les cercles concentriques représentent la distance à la source sonore.**
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-06.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-06.png' | relative_url }}){: style="width: 599px"}
 
 **Vos impressions personnelles**
 
@@ -202,7 +202,7 @@ D’où proviennent les sons que vous entendez ? Les sources sonores sont-elles 
 
 **Notez vos observations sur le schéma ci-contre. L’étoile symbolise votre position et les cercles concentriques représentent la distance à la source sonore.**
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-07.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-07.png' | relative_url }}){: style="width: 599px"}
 
 **Vos impressions personnelles**
 
@@ -214,7 +214,7 @@ Ma cartographie sonore
 
 ![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-08.png' | relative_url }})
 
-![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-09.png' | relative_url }})
+![]({{ '/assets/img/ecoacoustique/cahier-d-ecoute/cahier-d-ecoute-09.png' | relative_url }}){: style="width: 83px"}
 
 **Lieu : Date et heure :**
 

@@ -18,7 +18,7 @@ layout: default
   {%- endif %}
   {%- assign img_ok = 0 %}{% if page.image %}{% assign img_ok = site.static_files | where: "path", page.image | size %}{% endif %}
   {%- if img_ok > 0 and is_collecson %}
-  <figure class="post-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" loading="lazy"></figure>
+  <figure class="post-image"{% if page.image_max %} style="max-width: {{ page.image_max }}px"{% endif %}><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" loading="lazy"></figure>
   {%- endif %}
   {{ content }}
   <p class="back">

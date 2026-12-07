@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -26,7 +26,7 @@ Bien que les chauves-souris soient capables de voir, elles ont développé une m
 
 
 
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan2.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan2.png' | relative_url }}){: style="width: 404px"}
 
 
 
@@ -46,7 +46,7 @@ Une partie de ces informations auditives peut entrer dans   le   spectre   du
 
 Les   stations   de   compression   associées   à   l’extraction   du   gaz naturel   produisent   un   bruit   à   large   bande   24  heures  sur  24,  365  jours  par  an.  Avec  plus  d’un demi-million  de  puits  de  gaz  en  production  aux  États-Unis,  cette  infrastructure  est  une  source majeure  de  pollution  sonore  dans  le  paysage.
 
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan3.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan3.png' | relative_url }}){: style="width: 272px"}
 
 
 
@@ -56,11 +56,11 @@ Ces  chauves-souris  ont  également  modifié  leurs  cris  pour  adopt
 
 Le  chevauchement  géographique  de  l’aire  de  répartition  de  T.  brasiliensis  (zone  grise)  avec  les données disponibles pour les stations de compression de l’ouest des États-Unis (jaune). Il   est   clair   que   les   bruits   des   machines   nuisent   aux   performances   des   espèces de chauves-souris   qui   chassent   en   écoutant   les   insectes   se   déplaçant sur le sol.   
 
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan4.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan4.png' | relative_url }}){: style="width: 404px"}
 
 
 
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan5.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan5.png' | relative_url }}){: style="width: 234px"}
 
 
 
@@ -68,7 +68,7 @@ Les  résultats suggèrent  que  la  pollution  sonore  nuit  à  certai
 
 En   outre,   l’éducation   de   la   jeune   génération   est   également   un   aspect essentiel de   l’éducation environnementale. Les   gouvernements   peuvent   également   prendre   des   mesures   pour   assurer   une   gestion correcte  du  bruit  et  réduire  la  pollution  sonore.  Ils  peuvent  par  exemple  protéger  certaines  zones comme   des   parties   de   la   campagne,   des   parcs   ou   des   endroits  où  il  y  a  beaucoup  d’animaux sauvages  qui  pourraient  être  affectés  par  le  bruit.  L’établissement  de  réglementations  comprenant des   mesures   préventives   et   correctives,   comme   la   séparation   obligatoire   entre   les   zones résidentielles  et  les  sources  de  bruit  comme  les  aéroports,  des  amendes  en  cas  de  dépassement des  limites  de  bruit,  pourraient être  aussi  très  utiles.  La  création  de  zones  piétonnes  où  la  circulation n’est  autorisée  qu’à  certains  moments  de  la  journée,  ou  le  remplacement  de  l’asphalte  traditionnel par  des  options  plus  bruyantes  pourraient  également  être  des  mesures  importantes  pour  mettre  fin à la pollution sonore. 
 
-![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan6.png' | relative_url }})
+![]({{ '/assets/img/posts/quels-sont-les-effets-de-la-pollution-sonore-sur-les-chauve-souris/beatrice-brownwyn-aidan6.png' | relative_url }}){: style="width: 261px"}
 
 
 

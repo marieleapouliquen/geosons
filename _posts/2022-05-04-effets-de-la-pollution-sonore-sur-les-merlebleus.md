@@ -7,7 +7,7 @@ classe: "Élèves de SYA, 2022"
 image: /assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/EnviroSYA-2.png
 tags: ["Pollution sonore en milieu continental"]
 ---
-![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/EnviroSYA-2.png' | relative_url }})
+![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/EnviroSYA-2.png' | relative_url }}){: style="width: 47px"}
 
 
 
@@ -20,7 +20,7 @@ Le Merlebleu de l’Ouest est une espèce d’oiseaux qui subit les effets néga
 
 
 
-![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria1.png' | relative_url }})
+![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria1.png' | relative_url }}){: style="width: 227px"}
 
 
 
@@ -32,13 +32,13 @@ Ces résultats étaient cohérents chez les adultes et les poussins des trois es
 
 Les premières informations recueillies par les chercheurs concernaient les niveaux de base de corticostérone chez les oiseaux. La corticostérone est une hormone ayant une fonction importante dans le métabolisme et dans le stress et l’adaptation. Pour cette étude, les scientifiques ont prélevé des échantillons de sang de femelles adultes et de leur progéniture et évalué leur corticostérone de base pour la comparer au bruit retrouvé dans leur environnement. Les résultats ont montré que les zones plus bruyantes entraînent des niveaux de corticostérone plus faibles, les oiseaux essayant de s’adapter à leurs environnements à stress élevé comme moyen d’autoprotection.
 
-![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria2.png' | relative_url }})
+![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria2.png' | relative_url }}){: style="width: 485px"}
 
 
 
 En plus des informations sur les niveaux de corticostérone chez les Merlebleus de l’Ouest, les scientifiques ont également pris des données sur le succès d’éclosion en relation avec le bruit. Les données trouvées montrent qu’un environnement plus bruyant entraîne moins de succès d’éclosion pour ces oiseaux bleus. Les scientifiques de l’étude soupçonnent que cela peut être dû au fait que les appels d’accouplement sont noyés par le bruit et que les oiseaux sont donc incapables de trouver des partenaires et de se reproduire. Une autre hypothèse, relative aux niveaux plus élevés de corticostérone, est que les oiseaux sont plus stressés et en alerte plus élevée, et donc moins susceptibles de se reproduire en raison des menaces prédatrices perçues. Quelle que soit la cause, les données fournies par l’étude montrent qu’il y a un taux de réussite d’éclosion plus faible là où il y a plus de bruit.
 
-![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria3.png' | relative_url }})
+![]({{ '/assets/img/posts/effets-de-la-pollution-sonore-sur-les-merlebleus/zed-ellavictoria3.png' | relative_url }}){: style="width: 513px"}
 
 
 
