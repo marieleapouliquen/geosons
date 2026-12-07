@@ -3,7 +3,7 @@
 <head>
 {% include head.html %}
 </head>
-<body class="{{ page.layout }}{% if page.body_class %} {{ page.body_class }}{% endif %}">
+<body class="layout-{{ page.layout }}{% if page.body_class %} {{ page.body_class }}{% endif %}">
 <a class="skip" href="#main">Aller au contenu</a>
 <div class="wrap">
   {% include sidebar.html %}

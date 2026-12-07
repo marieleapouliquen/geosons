@@ -324,3 +324,10 @@ main { flex: 1; }
 .module-type { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--texte-doux); }
 .module-title { font-family: var(--font-titre); font-size: 18px; }
 @media (max-width: 600px) { .module-list a { grid-template-columns: 34px 1fr; } .module-type { grid-column: 2; } .module-title { grid-column: 2; } }
+
+/* Largeur : jamais de débordement horizontal */
+main { min-width: 0; overflow-wrap: break-word; }
+.content a { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .content table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
