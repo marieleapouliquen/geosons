@@ -14,10 +14,12 @@ locale: fr_FR
 timezone: Europe/Paris
 
 # --- Adresse du site ------------------------------------------------
-# Domaine dédié geosons.fr : url "https://geosons.fr", baseurl "" et fichier CNAME contenant geosons.fr
-# Dépôt de projet sans domaine (ex. github.io/geosons) : baseurl "/geosons"
-url: "https://geosons.fr"
-baseurl: ""
+# Le site est servi sous le domaine du site principal : https://www.marieleapouliquen.com/geosons/
+# (le workflow de publication règle baseurl automatiquement).
+# Pour un domaine dédié (ex. geosons.fr, s'il est de nouveau enregistré) : url "https://geosons.fr",
+# baseurl "" et fichier CNAME contenant geosons.fr.
+url: "https://www.marieleapouliquen.com"
+baseurl: "/geosons"
 
 contact_email: "contact.geosons@gmail.com"
 instagram: "https://www.instagram.com/geo.sons/"

@@ -57,7 +57,7 @@ cd site_geosons
 JEKYLL_NO_BUNDLER_REQUIRE=true jekyll serve
 ```
 
-puis ouvrir http://localhost:4000. (La variable évite de passer par le `Gemfile`, qui décrit l’environnement GitHub Pages.)
+puis ouvrir http://localhost:4000/geosons/. (La variable évite de passer par le `Gemfile`, qui décrit l’environnement GitHub Pages.)
 
 ## Publier sur GitHub Pages
 
@@ -65,5 +65,5 @@ Le site est construit et publié par GitHub Actions (`.github/workflows/pages.ym
 
 1. Créer un dépôt GitHub `geosons` et y pousser ce dossier.
 2. Dans *Settings → Pages*, choisir **Source : GitHub Actions**.
-3. Sans domaine propre, le site est servi sous `…/geosons/` : l’adresse de base est réglée automatiquement par le workflow.
-4. Avec le domaine **geosons.fr** : ajouter un fichier `CNAME` contenant `geosons.fr`, renseigner le domaine dans *Settings → Pages*, et chez le registraire faire pointer `geosons.fr` vers GitHub Pages (enregistrements A vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, et un CNAME `www` vers `marieleapouliquen.github.io`).
+3. Le site est servi sous le domaine du site principal : **https://www.marieleapouliquen.com/geosons/** (l’adresse de base est réglée automatiquement par le workflow).
+4. Le domaine **geosons.fr** n’est plus enregistré (vérifié le 7 décembre 2026). Pour le reprendre : le réenregistrer chez un registraire, puis ajouter un fichier `CNAME` contenant `geosons.fr`, renseigner le domaine dans *Settings → Pages*, et chez le registraire faire pointer `geosons.fr` vers GitHub Pages (enregistrements A vers 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, et un CNAME `www` vers `marieleapouliquen.github.io`).

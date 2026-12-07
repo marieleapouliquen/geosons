@@ -4,7 +4,7 @@ permalink: /politique-de-confidentialite/
 ---
 ## Qui sommes-nous ?
 
-L’adresse de notre site est : https://geosons.fr. Le site est édité par Marie-Léa Pouliquen ; pour toute question : [contact.geosons@gmail.com](mailto:contact.geosons@gmail.com).
+L’adresse de notre site est : https://www.marieleapouliquen.com/geosons/. Le site est édité par Marie-Léa Pouliquen ; pour toute question : [contact.geosons@gmail.com](mailto:contact.geosons@gmail.com).
 
 ## Données collectées
 
